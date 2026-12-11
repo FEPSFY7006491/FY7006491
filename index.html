@@ -92,14 +92,14 @@ p.ex1 {
 
   <hr>
   <h3 id="Introduction">Introduction</h3>
-<p class="ex1">     
+<p class="ex1" id="Introduction_InText">     
   Being able to drive provides individuals with independence and accessibility; however, conventional vehicle designs can present considerable challenges for drivers with lower-body disabilities. Standard vehicles heavily rely on pedals, which are foot-operated for acceleration and braking, and may be unsuitable for people with limited or no lower-body mobility. Mechanical engineering plays an important role in overcoming these barriers through the integration and development of specialised vehicle adaptations. These modifications include hand-operated driving controls, steering and secondary control adaptations, and vehicle access modifications (<a href="#ref-mobility-2022">Mobility Innovations, 2022</a>). This article will explore the mechanical principles behind these adaptations, examining how engineering design, ergonomics and safety considerations can contribute to vehicle accessibility and support people with lower-body disabilities in gaining more independence. 
  
 </p>
 
   <hr>
   <h3 id="Hand-operated Driving Controls">Hand-operated Driving Controls</h3>
-<p class="ex1">
+<p class="ex1" id="Paragraph2_InText">
       For drivers with lower-limb disabilities, hand controls are a common specialised device that is set up to enable them to use the accelerator and brake pedals. (<a href= "#ref-boyce-2012">Boyce, Fekety and Smither, 2012</a>) Commonly, in mechanically linked systems, these hand controls do this by rod linkages attached to the pedals which join together with a handle which is positioned alongside or beneath the steering wheel. Pushing the handle applies the brake. Pulling it back, pushing it down, or twisting it operates the accelerator. (<a href= "#ref-pilkey-2001">Pilkey, W., Thacker, J. and Shaw, G., 2001, p. 1</a>) This allows comparatively small hand movements to control vital functions of a vehicle that would otherwise be difficult to execute, through lever mechanisms and force transmission.
 </p>
 
@@ -110,25 +110,25 @@ p.ex1 {
 
   <hr>
   <h3 id="Steering and Secondary Control Adaptations">Steering and Secondary Control Adaptations</h3>
-<p class="ex1">
+<p class="ex1" id="Paragraph3_InText">
      In addition to braking and acceleration adaptations, steering and secondary controls can also be modified to make driving more accessible. One example is a steering wheel spinner knob, which allows the driver to rotate the steering wheel with one hand. This is especially beneficial for drivers operating hand-controlled acceleration and braking systems, as it allows the other hand to be available for using these controls. The knob is attached to the rim of a steering wheel, which allows the driver to turn the wheel with one hand. (<a href="#ref-spinner-knob-2026">Steering Wheel Spinner Knobs for Disabled Drivers in the UK (Complete 2026 Guide), 2026</a>) In addition, secondary controls, including indicator stalks, headlight switches and windscreen wiper controls, can be relocated and added to a remote control device that can be attached to the steering wheel. (<a href="#ref-torr-norris-2025">Torr-Norris, 2025</a>) By adding a remote control device, the driver’s need to reach for controls or change their hand position excessively is reduced while driving. Therefore, the ergonomic design of these adaptations is necessary as the controls need to be situated in positions that accommodate the driver’s physical requirements without conflicting with safe and efficient operation of the car.
 </p>
 
  <hr>
     <h3 id="Vehicle Access and Seating Modifications">Vehicle Access and Seating Modifications</h3>
-<p class="ex1">
+<p class="ex1" id="Paragraph4_InText">
       Alongside modifications for drivers with regard to steering and controls, there are also commonly changes made to the seating and ways that drivers can access the car. Wheelchair-accessible cars can use ramps, lifting platforms, lifts and swivel seats to help wheelchair users enter the car with reduced physical effort or pain (<a href="#ref-adaptation-installation-2020">The Adaptation Installation Company, 2020</a>). A ramp is usually installed if the vehicle is a minivan, and there are two types of ramps used for wheelchair users -  the manual ramp and the powered ramp. Manual ramps are operated by hand, which means that they offer a low-tech solution. Alternatively, powered ramps require a button (<a href="#ref-smith-2025">Smith, 2025</a>) and are more useful for people who drive alone or do not have the strength to deploy them themselves. Paired with gull-wing doors, hydraulic lifts can provide drivers with a smooth, uncomplicated way in and out of vehicles. The lift can lock the wheelchair in place and move with a remote or buttons, lifting the person from the ground to the floor of the car. When inside the vehicle, wheelchair restraint systems also secure the wheelchair, preventing any unwanted movement during travel. (<a href="#ref-smith-2025">Smith, 2025</a>) Additionally, a swivel seat can be fixed in place of a car seat. It rotates outwards from the vehicle to make entering and exiting the car easier. Some models also raise and lower, which is helpful if there is a height difference between the car seat and the wheelchair. (<a href="#ref-walker-2026">Walker, 2026</a>) These modifications are an excellent way of adapting everyday road cars to be accessible for a wider range of people without losing their independence or the cars’ safety and reliability.
 </p>
 
  <hr>
     <h3 id="Engineering Challenges and Safety">Engineering Challenges and Safety</h3>
-<p class="ex1">
+<p class="ex1" id="Paragraph5_InText">
       Despite the benefits of adapted vehicles, there are some engineering challenges that need to be taken into consideration. For instance, when modifying acceleration and braking systems, the responses from the hand-operated controls need to be consistent as mechanical or electric failures can compromise the driver's ability to control the car. Furthermore, by adding a ramp or lift, there must be alterations to the body of the vehicle; these must preserve the structural integrity and stability of the car. Engineers must also ensure these modifications do not interfere with necessary safety systems already in the car, for example, airbags and seatbelts. The cost of these specialist adaptations along with the complexity of altering the cars can restrict accessibility, creating a challenge for engineers to devise a solution that is reliable but also affordable.
 </p>
 
 <hr>
     <h3 id="Conclusion">Conclusion</h3>
-<p class="ex1">
+<p class="ex1" id="Paragraph6_InText">
       Through adaptations such as hand-operated driving controls, modified steering systems, wheelchair access and specialised seating, standard road cars can be adjusted to accommodate drivers with a wider range of physical requirements. These alterations demonstrate how mechanical engineering principles, including ergonomics, force transmission and structural design, can be implemented to accommodate everyday vehicles for distinct physical requirements. These modifications create opportunities for people with lower-limb disabilities to be more autonomous whilst still being safe.
 </p>
     
@@ -253,10 +253,14 @@ Mobility in Motion. (2025). <i>Push pull hand controls - mobility in motion.</i>
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Abstract_InText");
-    const AnalysisCount = displayWordCount("Analysis and discussion_InText");
+    const IntroductionCount = displayWordCount("Introduction_InText");
+    const Paragraph2Count = displayWordCount("Paragraph2_InText");
+    const Paragraph3Count = displayWordCount("Paragraph3_InText");
+    const Paragraph4Count = displayWordCount("Paragraph4_InText");
+    const Paragraph5Count = displayWordCount("Paragraph5_InText");
+    const Paragraph6Count = displayWordCount("Paragraph6_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + Paragraph2Count + Paragraph3Count + Paragraph4Count + Paragraph5Count + Paragraph6Count;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
